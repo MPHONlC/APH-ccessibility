@@ -37,7 +37,7 @@ APHccessibility = APHccessibility or {}
 local ACC = APHccessibility
 
 ACC.name = "APH-ccessibility"
-ACC.VERSION = "2026.11.06.02.09"
+ACC.VERSION = "2026.11.25.04.17"
 
 local DEFAULTS = {
 	sender_name = "character",

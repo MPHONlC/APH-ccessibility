@@ -90,8 +90,7 @@ end
 local Value = Adaptive.Value
 
 function Adaptive.Available()
-	return not IsConsoleUI() and type(LibAPH.SetFpsCap) == "function" and type(LibAPH.GetFpsCap) == "function"
-		and type(LibAPH.CanChangeGameSettings) == "function" and LibAPH.CanChangeGameSettings()
+	return not IsConsoleUI() and LibAPH.CanChangeGameSettings()
 end
 
 function Adaptive.Running()

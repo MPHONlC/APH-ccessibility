@@ -1,5 +1,5 @@
 # Changelog
 
-# VERSION 2026.12.09.01.04 (2026-12-09)
+# VERSION 2026.12.09.08.13 (2026-12-09)
 
-- Initial public release.
+- Removed extra checks for LibAPH's game setting functions.

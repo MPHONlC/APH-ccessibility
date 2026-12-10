@@ -1,0 +1,167 @@
+name: "\u2705 APH-ccessibility Test Checklist (PC)"
+description: Run through APH-ccessibility's PC test checklist and report results
+title: '[TEST][PC] '
+labels:
+- testing
+assignees:
+- MPHONlC
+body:
+- type: markdown
+  attributes:
+    value: Thanks for testing **APH-ccessibility** on PC! Check off everything you actually tested and confirmed working. Anything broken or partly working, describe it in the notes field at the end instead of checking it off.
+- type: input
+  id: version
+  attributes:
+    label: Add-on version
+    placeholder: e.g. 2026.09.29.21.48
+  validations:
+    required: true
+- type: dropdown
+  id: platform
+  attributes:
+    label: Platform
+    options:
+    - PC (NA)
+    - PC (EU)
+    - PC (PTS)
+  validations:
+    required: true
+- type: checkboxes
+  id: pc_tests
+  attributes:
+    label: PC tests confirmed working
+    options:
+    - label: 'Load: Enable APH-ccessibility and /reloadui.'
+    - label: 'Settings panel: Type /aphccessibility, then /accdm.'
+    - label: 'Without the menu library: Disable LibAddonMenu-2.0 and /reloadui.'
+    - label: 'Sender''s name: With Show chat as subtitles on, untick Show the sender''s name and send a line in Say. Tick it again and send another.'
+    - label: 'Name to use for other players: With Show chat as subtitles and Show the sender''s name on, pick Character name and have another player send a line. Pick Account name and have them send another.'
+    - label: 'Subtitles on: Tick Show chat as subtitles and send three lines in Say.'
+    - label: 'Names without the caret: With subtitles on and Character name picked, have another player send a line.'
+    - label: 'Test button: Press Test a subtitle.'
+    - label: 'Colour and time: Change Subtitle colour and How long each line stays (seconds), then press Test a subtitle.'
+    - label: 'Colour presets: Go through each entry in Colour preset, pressing Test a subtitle each time, ending on Custom (use the pickers).'
+    - label: 'Moving: Tick Let me drag the subtitles, drag the sample box, then untick and /reloadui.'
+    - label: 'Reset position: Press the red Reset Subtitle Position.'
+    - label: 'Background: Tick Background behind the text, change Background opacity (%) and Background colour, then press Test a subtitle.'
+    - label: 'Text size: Move Text size, then press Test a subtitle.'
+    - label: 'Typeface: With LibAPH-ccessibilityFonts on, pick Arcade Pixel, then Caveat, in Typeface.'
+    - label: 'Game default typeface: Pick Game default in Typeface.'
+    - label: 'Font library missing: Pick Arcade Pixel in Typeface, disable LibAPH-ccessibilityFonts and /reloadui, then open the settings. /reloadui once more.'
+    - label: 'Font library back: Turn LibAPH-ccessibilityFonts back on and /reloadui. Then disable it again and /reloadui.'
+    - label: 'Which chat: Untick Say and send a line in Say. Tick it again and send another.'
+    - label: 'No-chat mode section: Open the settings and find No-chat mode.'
+    - label: 'Quiet key: Set Turn quiet (no-chat mode) on or off under Controls, Keybindings, APH-ccessibility, then press it twice.'
+    - label: 'Quiet: chat box: Press your quiet key.'
+    - label: 'Quiet: chat box stays hidden: With quiet on and Hide the chat box ticked, press Escape and go back to the HUD. Repeat with the Character screen and the map. Then have someone message you and turn quiet off.'
+    - label: 'Quiet: chat background: Minimize chat, turn quiet on, then open and close the inventory, the map and the Escape menu. Turn quiet off.'
+    - label: 'Quiet: Enter: With quiet on, press Enter.'
+    - label: 'Quiet: half typed message: Type part of a message without sending it, then press your quiet key, then press it again and open chat.'
+    - label: 'Quiet: chat comes back: Have someone say something while quiet is on, then press your quiet key.'
+    - label: 'Quiet: chat bubbles: Turn the game''s chat bubbles on, have someone say something near you with quiet on, then with it off.'
+    - label: 'Quiet: NPC subtitles: Turn the game''s subtitles on and walk past talking NPCs with quiet on, then with it off.'
+    - label: 'Quiet: subtitle on screen: Press your quiet key while an NPC subtitle is on screen.'
+    - label: 'Quiet: NPC voices: Talk to a voiced NPC with quiet on, then with it off.'
+    - label: 'Quiet: NPC conversation: Take a quest from an NPC with quiet on.'
+    - label: 'Quiet: voice chat: In group voice chat, turn quiet on, then off.'
+    - label: 'Quiet: chat read aloud: Turn on the game''s text chat narration, then have someone chat with quiet on, then with it off.'
+    - label: 'Quiet: your game settings: Write down your voice volume and voice chat volume, press your quiet key twice, and read them again.'
+    - label: 'Quiet: quit while on: Turn quiet on, exit the game, start it again and read your voice volume in the game''s settings before pressing anything.'
+    - label: 'Quiet: reload while on: Turn quiet on and /reloadui.'
+    - label: 'Quiet: each tick: Untick each No-chat mode tick except Keep chat subtitles in turn with quiet on, then tick it again.'
+    - label: 'Other players: names: Tick Hide other players'' names and health bars with quiet off, near other players and in a group. Then untick it.'
+    - label: 'Other players: bar under the compass: Tick Hide other players'' bar under the compass. Look at another player, then at a player you''re dueling and at an NPC. Untick it and look at the player again.'
+    - label: 'Other players: keep bars on players you can attack: With Hide other players'' bar under the compass ticked, untick Keep the bar on players you can attack and look at a player you''re dueling. Tick it again.'
+    - label: 'Other players: interact prompt: Tick Hide the interact prompt on other players. Look at another player and hold the key that opens their interact menu, then have someone send you a group invite. Untick it.'
+    - label: 'Other players: keep revive and invite prompts: With Hide the interact prompt on other players ticked, untick Keep revive and invite prompts. Have someone send you a group invite, then look at a dead player. Tick it again.'
+    - label: 'NPC interact prompt: Look at an NPC you can talk to, then tick Hide the interact prompt on NPCs and look again. Press the interact key on them, then look at a door. Untick it.'
+    - label: 'Other players: followers: Tick Hide followers near crafting stations with quiet off, beside a crafting station with pets out.'
+    - label: 'Other players: models: Tick Hide other players (experimental) with quiet off, in a town.'
+    - label: 'Other players: Escape menu: With them hidden, press Escape, wait, then close the menu. Reload and do it again.'
+    - label: 'Other players: Settings: With them hidden, open Settings, Addons, APH-ccessibility, change a setting and close Settings. Do the same from Settings, Video.'
+    - label: 'Other players: gamepad mode: In gamepad mode, with them hidden, press the Menu button and move through the entries, into Character''s submenu, then back out.'
+    - label: 'Other players: other screens: With them hidden, open the inventory, the journal and a social screen, closing each one. Then change zone and come back.'
+    - label: 'Other players: turned off: Untick it, then open the menu.'
+    - label: 'Other players: Character screen spin: With them hidden, open the Character screen, then Collections, and turn your character on each.'
+    - label: 'Other players: other screens off: Untick Keep them hidden on other screens, then open the inventory.'
+    - label: 'Other players: no cat from menus: With them hidden, open and close the main menu screens you use, the map and the Crown Store.'
+    - label: 'Other players: after a load screen: With them hidden, log out and back in, then travel to a wayshrine.'
+    - label: 'Other players: effects: With them hidden and Turn their effects down too ticked, open Settings, Video. Then untick Turn their effects down too and look again.'
+    - label: 'Quiet: models come back: Turn quiet off, then /reloadui.'
+    - label: 'Quiet: models in Cyrodiil: With that tick on, go into Cyrodiil and into a battleground.'
+    - label: 'Quiet: models after a crate: With that tick on, open and close the Crown Crate screen.'
+    - label: 'Quiet switch: Tick Quiet in the settings, then untick it.'
+    - label: '/accquiet: Type /accquiet.'
+    - label: 'Quiet: gamepad mode: Turn on gamepad mode and repeat Quiet: chat box and Quiet: chat comes back.'
+    - label: 'Quiet with pChat: With pChat on, /reloadui and press your quiet key twice.'
+    - label: 'Focus panel: Tick Show the focus panel, then track a quest in your journal.'
+    - label: 'Focus panel steps and icons: Track a quest that asks for two or more things at once and finish one of them. Then track one with optional steps or a hint, and one that is a delve, dungeon or daily quest.'
+    - label: 'Focus key: Set Show or hide the focus panel under Controls, Keybindings, APH-ccessibility, then press it twice.'
+    - label: 'Next up in a chain: With LibQuestData on, track a quest that leads into another, such as a zone story quest.'
+    - label: 'Next up without a chain: Disable LibQuestData and load in again, with three or more quests accepted.'
+    - label: 'Switching tracked quest: Use the game''s own control to switch your tracked quest.'
+    - label: 'In this area: Accept two quests in the zone you''re in and one somewhere else, and track a third.'
+    - label: 'Most area quests: Set Most quests in the area list to 1.'
+    - label: 'Focus sections: Untick Now: my tracked quest, Next up, Other quests in this area and My list in turn, then tick them again.'
+    - label: 'Empty panel: With every section unticked, open and close the inventory.'
+    - label: 'Panel look: Move Panel width, Text size and Background opacity (%) under Focus.'
+    - label: 'Moving the panel: Tick Let me move the panel, drag it, then untick and /reloadui.'
+    - label: 'Moving the panel in gamepad mode: Switch to gamepad mode and open Add-On Settings, APH-ccessibility. Choose Move and resize (Sticks). Move the panel with the RIGHT ANALOG STICK, push the LEFT ANALOG STICK left, right, up and down, then let go of both and wait 5 seconds.'
+    - label: 'Subtitles: move and resize in gamepad mode: Switch to gamepad mode and open Add-On Settings, APH-ccessibility. Choose Move and resize the subtitles (Sticks). Move the subtitles with the RIGHT ANALOG STICK and push the LEFT ANALOG STICK up and down, then let go of both and wait 5 seconds.'
+    - label: 'Keyboard and gamepad mode keep their own panel: In keyboard mode move the focus panel to the top left and set Background opacity (%) to 0. Switch to gamepad mode, move it to the bottom right and set the opacity to 50. Switch back and forth, then /reloadui in each mode.'
+    - label: 'Panel lines up with its edge: Tick Let me move the panel. Drag it to the left edge of the screen, then the middle, then the right edge, and watch the text while you drag. Press Reset Panel Position.'
+    - label: 'Reset panel position: Press the red Reset Panel Position.'
+    - label: 'Hide the game''s tracker: Tick Hide the game''s quest tracker, /reloadui, then untick it.'
+    - label: 'Settings without tooltips: Hover Name to use for other players, the five Other players ticks (names and health bars, followers, other players, keep them hidden on other screens, their effects) and Hide the game''s quest tracker.'
+    - label: 'Objective on screen: Tick Show my objective on screen with a quest tracked.'
+    - label: 'Objective place: Pick Above the crosshair in Where it shows, then move Text size under Objective on screen.'
+    - label: 'Objective updates: Finish one step of the tracked quest.'
+    - label: 'My list: Type three things into Item 1, Item 2 and Item 3 under My list.'
+    - label: 'Ticking off: Tick Done beside one item, then click another item in the panel.'
+    - label: 'Clear ticked items: Press the red Clear ticked items.'
+    - label: '/acctodo: Type /acctodo buy soul gems, then /acctodo on its own.'
+    - label: 'List full: Fill all 8 items, then type /acctodo one more.'
+    - label: 'Keybinds: Set Turn subtitles on or off under Controls, Keybindings, APH-ccessibility, and press it twice.'
+    - label: 'Key bindings section: Open the settings and find Key bindings.'
+    - label: 'Key bindings in gamepad mode: Switch to gamepad mode and open Add-On Settings, APH-ccessibility. Switch back to keyboard mode and open its panel.'
+    - label: 'Keep my key bindings: Bind a key to an action that has no key by default (an add-on''s key, for example), note x in the status line, then press Keep my key bindings.'
+    - label: 'Kept key combination: Bind a combination such as Alt+S or Ctrl+Shift+F to an action that has no key by default, press Keep my key bindings, then /reloadui and press the combination.'
+    - label: 'Kept keys after /reloadui: After keeping, /reloadui, press a kept key, and open Controls, Keybindings.'
+    - label: 'Kept key rebound: Rebind a kept key to another key in Controls, /reloadui, and press the new key.'
+    - label: 'Kept keys and Reset to Default: With keys kept, press Reset to Default in Controls, Keybindings, then /reloadui.'
+    - label: 'Forget kept bindings: Press Forget kept bindings, read the warning and confirm, then /reloadui.'
+    - label: 'Bind past the limit: With the game''s saved key bindings full (the status line reads The game saves y of y), open Controls, Keybindings and bind a key no other action uses to an action that has no key. /reloadui. Then untick Bind past the limit and try another one.'
+    - label: 'Chat Logs: Turn Chat Logs off and press a keybind.'
+    - label: 'Reset to defaults: With quiet on and two items in My list, press the red RESET TO DEFAULTS.'
+    - label: 'Bug Report button: Open the add-on''s settings and look at the top, then press BUG REPORT.'
+    - label: 'Frame rate cap: Tick Set the frame rate cap when I log in, type 60, then uncapped, then nope, then /reloadui.'
+    - label: 'Adaptive frame rate: what you''re doing: Tick Adapt the frame rate and graphics with Preset on Balanced. Watch Right now while you stand still for 20 seconds, open a menu, stand still for 3 minutes, then move and start a fight.'
+    - label: 'Adaptive frame rate: graphics steps: With Balanced, stand somewhere busy where the frame rate stays under 60 for a few seconds, then go somewhere quiet and wait.'
+    - label: 'Adaptive frame rate: loading screens and off: While graphics are lowered, travel to another zone. Then untick Adapt the frame rate and graphics.'
+    - label: 'Adaptive frame rate: presets and advanced: Read the tooltip of each Preset. Tick Show the advanced options. Change Cap in menus.'
+    - label: 'Adaptive frame rate: heavy effects: In Video set Ambient Occlusion and water reflections to their highest, Depth of Field on, Bloom on and DLSS and FSR off. Pick Handheld battery, go somewhere busy until Right now says 5 steps lower, and open Video. Then turn on FSR and open Video again. Untick Adapt the frame rate and graphics at the end.'
+    - label: 'Adaptive frame rate: your own cap steps aside: Tick Set the frame rate cap when I log in with a cap of 72. Tick Adapt the frame rate and graphics, and after the reload look for the Frame rate section and move around. Then untick Adapt the frame rate and graphics.'
+    - label: 'My list without a limit: Add ten items with Add to my list and /acctodo, tick two, then set Items shown in the panel to 1, 2 and 3.'
+    - label: 'My list on PC gamepad: In gamepad mode open Add-On Settings, APH-ccessibility, with two items on the list. Look at Tick or untick an item and Remove an item, then pick an item under each.'
+    - label: 'Next up two steps: With LibQuestData installed, track a chain quest and set Quests under Next up to 2.'
+    - label: 'Settings without LibAddonMenu: Disable LibAddonMenu-2.0, /reloadui, type /aphccessibility and /accdm, then look under Controls, Keybindings, APH-ccessibility.'
+    - label: 'Chat window: 10 seconds: Under Chat window, tick Set how long chat stays on screen, set Chat stays on screen for (seconds) to 10, then send a line in Say and wait.'
+    - label: 'Chat window: 1 second: Set Chat stays on screen for (seconds) to 1, then send a line in Say.'
+    - label: 'Chat window: 5 minutes: Type 300 in the box beside Chat stays on screen for (seconds), press Enter, then send a line and wait.'
+    - label: 'Chat window: 0 seconds: Set Chat stays on screen for (seconds) to 0, send a line and wait a few minutes.'
+    - label: 'Chat window: new tab: With 0 seconds set, add a new chat tab and send a line that shows in it.'
+    - label: 'Chat window: gamepad mode: Turn on gamepad mode and /reloadui. Open the settings, pick Chat stays on screen for (seconds), then Type a number, and enter 60. Send a line in Say and wait.'
+    - label: 'Chat window: typing: In gamepad mode with 10 seconds set, open the chat and keep typing for more than 10 seconds before you send.'
+    - label: 'Chat window: Game default: Untick Set how long chat stays on screen, then send a line in keyboard mode and in gamepad mode.'
+    - label: 'Subtitle sample: With Show chat as subtitles on, change Colour preset, Subtitle colour, Background opacity (%), Background colour and Text size in turn.'
+    - label: 'Background from opacity: Untick Background behind the text, then move Background opacity (%) above 0.'
+    - label: 'Background from colour: Untick Background behind the text, then pick a Background colour.'
+    - label: 'Keep chat subtitles: With Show chat as subtitles on, tick Keep chat subtitles under No-chat mode, press your quiet key and have someone say something.'
+    - label: 'Keep chat subtitles off: With quiet still on, untick Keep chat subtitles and have someone say something.'
+    - label: 'Keep chat subtitles greyed: Untick Hide the chat box, then tick it again.'
+- type: textarea
+  id: notes
+  attributes:
+    label: Anything broken, partly working, or not tested
+    description: 'One line per issue: which test, what happened instead of Expected.'
+    placeholder: 'e.g. PC-L-04 Bug report: popup opened but API version line was blank'

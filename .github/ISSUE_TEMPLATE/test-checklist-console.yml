@@ -1,0 +1,133 @@
+name: "\u2705 APH-ccessibility Test Checklist (Console)"
+description: Run through APH-ccessibility's Console test checklist and report results
+title: '[TEST][Console] '
+labels:
+- testing
+assignees:
+- MPHONlC
+body:
+- type: markdown
+  attributes:
+    value: Thanks for testing **APH-ccessibility** on Console! Check off everything you actually tested and confirmed working. Anything broken or partly working, describe it in the notes field at the end instead of checking it off.
+- type: input
+  id: version
+  attributes:
+    label: Add-on version
+    placeholder: e.g. 2026.09.29.21.48
+  validations:
+    required: true
+- type: dropdown
+  id: platform
+  attributes:
+    label: Platform
+    options:
+    - Console (Xbox)
+    - Console (PlayStation)
+  validations:
+    required: true
+- type: checkboxes
+  id: console_tests
+  attributes:
+    label: Console tests confirmed working
+    options:
+    - label: 'Load: Enable APH-ccessibility in the add-ons list and load in.'
+    - label: 'Settings panel: Open APH-ccessibility from the game''s Add-On Settings, then type /aphccessibility.'
+    - label: 'Without the menu library: Disable LibHarvensAddonSettings and load in again.'
+    - label: 'Sender''s name: With Show chat as subtitles on, turn off Show the sender''s name and send a line in Say. Turn it back on and send another.'
+    - label: 'Name to use for other players: With Show chat as subtitles and Show the sender''s name on, pick Character name and have another player send a line. Pick Account name and have them send another.'
+    - label: 'Subtitles on: Tick Show chat as subtitles and send three lines in Say.'
+    - label: 'Names without the caret: With subtitles on and Character name picked, have another player send a line.'
+    - label: 'Test button: Press Test a subtitle.'
+    - label: 'Colour and time: Change Subtitle colour and How long each line stays (seconds), then press Test a subtitle.'
+    - label: 'Colour presets: Go through each entry in Colour preset, pressing Test a subtitle each time, ending on Custom (use the pickers).'
+    - label: 'Moving: Tick Let me drag the subtitles, move it with the RIGHT ANALOG STICK, then untick and load in again.'
+    - label: 'Reset position: Press the red Reset Subtitle Position.'
+    - label: 'Background: Tick Background behind the text, change Background opacity (%) and Background colour, then press Test a subtitle.'
+    - label: 'Text size: Move Text size, then press Test a subtitle.'
+    - label: 'No typeface on console: Open the Subtitle font section.'
+    - label: 'Which chat: Untick Say and send a line in Say. Tick it again and send another.'
+    - label: 'No-chat mode section: Open the settings and find No-chat mode.'
+    - label: 'Quiet key: Set Turn quiet (no-chat mode) on or off under Controls, APH-ccessibility, then press it twice.'
+    - label: 'Quiet: chat: Turn quiet on.'
+    - label: 'Quiet: chat stays hidden: With quiet on, open the main menu and close it, then open and close the map.'
+    - label: 'Quiet: chat log: With quiet on, press the button that opens the text chat log.'
+    - label: 'Quiet: chat comes back: Have someone say something while quiet is on, then turn it off.'
+    - label: 'Quiet: NPC subtitles: Turn the game''s subtitles on and walk past talking NPCs with quiet on, then with it off.'
+    - label: 'Quiet: NPC voices: Talk to a voiced NPC with quiet on, then with it off.'
+    - label: 'Quiet: NPC conversation: Take a quest from an NPC with quiet on.'
+    - label: 'Quiet: voice chat: In group voice chat, turn quiet on, then off.'
+    - label: 'Quiet: your game settings: Write down your voice volume and voice chat volume, turn quiet on and off, and read them again.'
+    - label: 'Quiet: quit while on: Turn quiet on, exit the game and start it again.'
+    - label: 'Quiet: each tick: Turn off each No-chat mode tick except Keep chat subtitles in turn with quiet on, then turn it back on.'
+    - label: 'Other players: no followers option: Open the Other players settings.'
+    - label: 'Other players: models: Tick Hide other players (experimental) with quiet off, in a town.'
+    - label: 'Other players: gamepad menu: With them hidden, press the Menu button and move through the entries, into Character''s submenu, then back out.'
+    - label: 'Other players: Settings: With them hidden, open Settings, change a setting under Add-Ons, APH-ccessibility, then close the menu.'
+    - label: 'Other players: other screens: With them hidden, open the inventory, the journal and a social screen, closing each one. Then change zone and come back.'
+    - label: 'Other players: turned off: Untick it, then open the menu.'
+    - label: 'Other players: Character screen spin: With them hidden, open the Character screen, then Collections, and turn your character on each.'
+    - label: 'Other players: other screens off: Untick Keep them hidden on other screens, then open the inventory.'
+    - label: 'Other players: no cat from menus: With them hidden, open and close the main menu screens you use, the map and the Crown Store.'
+    - label: 'Other players: after a load screen: With them hidden, log out and back in, then travel to a wayshrine.'
+    - label: 'Other players: no effects option: Tick Hide other players (experimental) and look at the ticks under it.'
+    - label: 'Quiet: models come back: Turn quiet off, then reload.'
+    - label: 'Quiet: models in Cyrodiil: With that tick on, go into Cyrodiil and into a battleground.'
+    - label: 'Other players: no names option: Open the Other players settings.'
+    - label: 'Other players: bar under the compass: Turn on Hide other players'' bar under the compass. Look at another player, then at a player you''re dueling and at an NPC. Turn it off and look at the player again.'
+    - label: 'Other players: keep bars on players you can attack: With Hide other players'' bar under the compass turned on, turn off Keep the bar on players you can attack and look at a player you''re dueling. Turn on it again.'
+    - label: 'Other players: interact prompt: Turn on Hide the interact prompt on other players. Look at another player and hold the key that opens their interact menu, then have someone send you a group invite. Turn it off.'
+    - label: 'Other players: keep revive and invite prompts: With Hide the interact prompt on other players turned on, turn off Keep revive and invite prompts. Have someone send you a group invite, then look at a dead player. Turn on it again.'
+    - label: 'NPC interact prompt: Look at an NPC you can talk to, then turn on Hide the interact prompt on NPCs and look again. Press the interact key on them, then look at a door. Turn it off.'
+    - label: 'Quiet switch: Turn on Quiet in the settings, then turn it off.'
+    - label: 'Focus panel: Tick Show the focus panel, then track a quest in your journal.'
+    - label: 'Focus panel steps and icons: Track a quest that asks for two or more things at once and finish one of them. Then track one with optional steps or a hint, and one that is a delve, dungeon or daily quest.'
+    - label: 'Focus key: Set Show or hide the focus panel under Controls, Keybindings, APH-ccessibility, then press it twice.'
+    - label: 'Next up in a chain: With LibQuestData on, track a quest that leads into another, such as a zone story quest.'
+    - label: 'Next up without a chain: Disable LibQuestData and load in again, with three or more quests accepted.'
+    - label: 'Switching tracked quest: Use the game''s own control to switch your tracked quest.'
+    - label: 'In this area: Accept two quests in the zone you''re in and one somewhere else, and track a third.'
+    - label: 'Most area quests: Set Most quests in the area list to 1.'
+    - label: 'Focus sections: Untick Now: my tracked quest, Next up, Other quests in this area and My list in turn, then tick them again.'
+    - label: 'Empty panel: With every section unticked, open and close the inventory.'
+    - label: 'Panel look: Move Panel width, Text size and Background opacity (%) under Focus.'
+    - label: 'Moving the panel: Choose Move and resize (Sticks) in the settings. Move the panel with the RIGHT ANALOG STICK, push the LEFT ANALOG STICK left, right, up and down, then let go of both and wait 5 seconds, then load in again.'
+    - label: 'Subtitles: move and resize: In the settings, choose Move and resize the subtitles (Sticks). Move the subtitles with the RIGHT ANALOG STICK and push the LEFT ANALOG STICK up and down, then let go of both and wait 5 seconds.'
+    - label: 'Panel lines up with its edge: Choose Move the panel (Right Stick) and move it with the RIGHT ANALOG STICK to the left edge of the screen, then the middle, then the right edge, and watch the text while it moves. Choose Reset Panel Position.'
+    - label: 'Reset panel position: Press the red Reset Panel Position.'
+    - label: 'Hide the game''s tracker: Tick Hide the game''s quest tracker, load in again, then untick it.'
+    - label: 'Settings without tooltips: Highlight Name to use for other players, Hide other players (experimental), Keep them hidden on other screens and Hide the game''s quest tracker.'
+    - label: 'Objective on screen: Tick Show my objective on screen with a quest tracked.'
+    - label: 'Objective place: Pick Above the crosshair in Where it shows, then move Text size under Objective on screen.'
+    - label: 'Objective updates: Finish one step of the tracked quest.'
+    - label: 'My list: Type three things into Item 1, Item 2 and Item 3 under My list.'
+    - label: 'Ticking off: Tick Done beside one item.'
+    - label: 'Clear ticked items: Press the red Clear ticked items.'
+    - label: 'Keybinds: Set Turn subtitles on or off under Controls, APH-ccessibility, and press it twice.'
+    - label: 'No key bindings section: Open the settings.'
+    - label: 'Chat Logs: Turn Chat Logs off and press a keybind.'
+    - label: 'Reset to defaults: With quiet on and two items in My list, press the red RESET TO DEFAULTS.'
+    - label: 'Bug Report button: Open the add-on''s settings and look at the first entry, then press it.'
+    - label: 'My list without a limit: Add several items with Add to my list. Press Tick or untick an item and pick one, then press Remove an item and pick another. Set Items shown in the panel to 1, 2 and 3.'
+    - label: 'My list with one item: Remove every item, add one item, then press Tick or untick an item and pick it, do it again, and press Remove an item and pick it.'
+    - label: 'My list updates live: With three items on the list, stay on the settings page: tick one, open Tick or untick an item again, remove one, open Remove an item again, then press Clear ticked items. Then remove the last items.'
+    - label: 'Next up two steps: With LibQuestData installed, track a chain quest and set Quests under Next up to 2.'
+    - label: 'Settings links: Open the settings and scroll down to Links. Pick Website, then No; pick it again, then Yes. Try Feedback, Translation and Donate.'
+    - label: 'Chat window: 1 minute: Under Chat window, turn on Set how long chat stays on screen, set Chat stays on screen for (seconds) to 60, then send a line in Say and wait.'
+    - label: 'Chat window: 10 seconds: Type 10 in Type the seconds, send a line and wait.'
+    - label: 'Chat window: typed limit: Type 450 in Type the seconds.'
+    - label: 'Chat window: 1 second: Type 1 in Type the seconds, send a line and wait.'
+    - label: 'Chat window: typing: With 10 seconds set, open the chat and keep the on-screen keyboard up for more than 10 seconds before you send.'
+    - label: 'Chat window: 0 seconds: Set Chat stays on screen for (seconds) to 0, send a line and wait a few minutes.'
+    - label: 'Chat window: Game default: Turn off Set how long chat stays on screen, send a line and wait.'
+    - label: 'Subtitle sample: With Show chat as subtitles on, change Colour preset, Subtitle colour, Background opacity (%), Background colour and Text size in turn.'
+    - label: 'Background from opacity: Turn off Background behind the text, then move Background opacity (%) above 0.'
+    - label: 'Background from colour: Turn off Background behind the text, then pick a Background colour.'
+    - label: 'Keep chat subtitles: With Show chat as subtitles on, turn on Keep chat subtitles under No-chat mode, turn quiet on and have someone say something.'
+    - label: 'Keep chat subtitles off: With quiet still on, turn off Keep chat subtitles and have someone say something.'
+    - label: 'Keep chat subtitles greyed: Turn off Hide the chat box, then turn it back on.'
+- type: textarea
+  id: notes
+  attributes:
+    label: Anything broken, partly working, or not tested
+    description: 'One line per issue: which test, what happened instead of Expected.'
+    placeholder: 'e.g. PC-L-04 Bug report: popup opened but API version line was blank'
